@@ -29,44 +29,6 @@ https://student-performance-analytics-system-2whb.onrender.com
 
 ---
 
-# 📸 Screenshots
-
-## Landing Page
-
-![Landing Page](screenshots/landing.png)
-
----
-
-## Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
----
-
-## Student Database
-
-![Student Database](screenshots/students.png)
-
----
-
-## Analytics
-
-![Analytics](screenshots/analytics.png)
-
----
-
-## AI Prediction
-
-![Prediction](screenshots/prediction.png)
-
----
-
-## ML Models
-
-![ML Models](screenshots/models.png)
-
----
-
 # 🚀 Features
 
 ✅ Student Performance Prediction
